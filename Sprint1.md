@@ -16,6 +16,9 @@ X
 - 직업 파싱 (예, painter -> JOB)
 - 인용 파싱 (예, "xxx" -> QUOTE)
 
+### Task 1-1: 
+R_square -> RMSE
+
 ### Task 2: 단어 정보가 모델 (word weights)
 
 ### Task 3: user, question, topic 정보
